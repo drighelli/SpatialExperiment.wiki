@@ -1,6 +1,6 @@
 # Contributor guidelines
 
-This page summarizes our contributor guidelines for the `SpatialExperiment` package.
+This page summarizes our contributor guidelines for the core developers of the `SpatialExperiment` package.
 
 - Proposed changes should be prepared as pull requests (PRs) in branches forked from `master` branch. The developer preparing the PR then assigns one of the other core developers as reviewer in the GitHub PR. The reviewer checks the PR, suggests any changes in comments in the PR, then approves the PR, merges it into `master` branch, and pushes to `upstream` (i.e. Bioc-devel). If the assigned reviewer is busy, then feel free to discuss with the other core developers and re-assign. The `master` branch is protected in GitHub settings, requiring at least one approval from an assigned reviewer before merging a PR.
 
