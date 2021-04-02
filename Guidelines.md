@@ -1,4 +1,4 @@
-# Contributor guidelines
+# Contributor guidelines for core developers
 
 This page summarizes our contributor guidelines for the core developers of the `SpatialExperiment` package.
 
