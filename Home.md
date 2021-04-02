@@ -1,4 +1,4 @@
-Welcome to the SpatialExperiment wiki!
+Welcome to the `SpatialExperiment` wiki!
 
 # Contents
 
